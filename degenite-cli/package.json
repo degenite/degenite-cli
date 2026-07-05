@@ -1,0 +1,16 @@
+{
+  "name": "degenite-cli",
+  "version": "0.1.0",
+  "description": "Unofficial community command-line client for a DEGENITE-compatible trading API.",
+  "type": "module",
+  "bin": {
+    "degenite": "./bin/degenite.js"
+  },
+  "scripts": {
+    "start": "node bin/degenite.js"
+  },
+  "dependencies": {
+    "degenite-sdk": "^0.1.0"
+  },
+  "license": "MIT"
+}
